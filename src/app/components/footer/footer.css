@@ -1,0 +1,161 @@
+/* styles/footer.css */
+.footer {
+    background: var(--text-dark);
+    color: white;
+    margin-top: 50px;
+    border-top: 3px solid var(--blue);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Логотип */
+.footer-logo-section {
+    max-width: 300px;
+}
+
+.footer-logo {
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.footer-logo-text {
+    color: white;
+}
+
+.footer-logo-partner {
+    color: var(--green);
+    position: relative;
+}
+
+.footer-description {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Навигация */
+.footer-nav {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-nav-item {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+}
+
+.footer-nav-item:hover {
+    color: var(--green);
+}
+
+/* Возраст */
+.footer-info {
+    display: flex;
+    align-items: center;
+}
+
+.footer-age {
+    display: flex;
+    align-items: center;
+}
+
+.age-badge {
+    background: var(--blue);
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 5px 12px;
+    border-radius: 50%;
+    display: inline-block;
+    line-height: 1;
+}
+
+/* Нижняя часть */
+.footer-bottom {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-logo-section {
+        max-width: 100%;
+    }
+
+    .footer-nav {
+        gap: 15px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-nav-item {
+        white-space: normal;
+    }
+
+    .footer-info {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-container {
+        padding: 25px 15px 15px;
+    }
+
+    .footer-logo {
+        font-size: 1.5rem;
+    }
+
+    .footer-description {
+        font-size: 13px;
+    }
+
+    .footer-nav-item {
+        font-size: 15px;
+    }
+
+    .age-badge {
+        font-size: 18px;
+        padding: 4px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}

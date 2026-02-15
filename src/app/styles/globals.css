@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+:root {
+    /* Основные цвета партнерки */
+    --blue: #2563eb;
+    /* Основной синий */
+    --blue-hover: #1d4ed8;
+    /* Синий при наведении */
+    --green: #16a34a;
+    /* Основной зеленый */
+    --green-hover: #15803d;
+    /* Зеленый при наведении */
+
+    /* Фоны */
+    --bg-white: #ffffff;
+    --bg-gray: #f3f4f6;
+
+    /* Текст */
+    --text-dark: #111827;
+    --text-gray: #6b7280;
+
+    /* Границы */
+    --border: #e5e7eb;
+}

@@ -1,0 +1,335 @@
+// data/casinos.js
+const MASSIVE = [
+    { 
+        name: "BEEF", 
+        url: "https://beef-route-three.com/c0f30a6ff", 
+        image: "/images/logo/1-beef.png",
+        rating: 4.8,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Play'n GO"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "MONRO", 
+        url: "https://mnr-blse21.com/c340ec9f3", 
+        image: "/images/logo/2-monro.jpg",
+        rating: 4.7,
+        bonus: "150% на первый депозит",
+        minDeposit: "500₽",
+        depositBonus: "300 фриспинов в подарок",
+        providers: ["Microgaming", "Pragmatic Play", "Yggdrasil"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "ROX", 
+        url: "https://rox-media4.com/c32d95b73", 
+        image: "/images/logo/3-rox.png",
+        rating: 4.9,
+        bonus: "200% на депозит + 200 FS",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["NetEnt", "Microgaming", "Playtech", "Evolution"],
+        withdrawal: ["5-10 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "STARDA", 
+        url: "https://strd-blit10.com/cbe33cb88", 
+        image: "/images/logo/4-starda.jpg",
+        rating: 4.6,
+        bonus: "100% на депозит + 100 FS",
+        minDeposit: "500₽",
+        depositBonus: "кэшбэк 10% по пятницам",
+        providers: ["Pragmatic Play", "Hacksaw", "Relax Gaming"],
+        withdrawal: ["15-30 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "MARTIN", 
+        url: "https://martin-way-six.com/c2669985b", 
+        image: "/images/logo/5-martin.jpg",
+        rating: 4.5,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "DRIP", 
+        url: "https://drp-blrs21.com/c70137a7e", 
+        image: "/images/logo/6-drip.png",
+        rating: 4.7,
+        bonus: "200% на депозит",
+        minDeposit: "700₽",
+        depositBonus: "200 фриспинов за регистрацию",
+        providers: ["Play'n GO", "Quickspin", "Thunderkick"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "GIZBO", 
+        url: "https://gizbo-way-seven.com/c3960d3b0", 
+        image: "/images/logo/7-gizbo.png",
+        rating: 4.8,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Microgaming"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "SOL", 
+        url: "https://sol-blsm10.com/c04c439e0", 
+        image: "/images/logo/8-sol.webp",
+        rating: 4.4,
+        bonus: "150% на депозит",
+        minDeposit: "500₽",
+        depositBonus: "150 фриспинов",
+        providers: ["Yggdrasil", "Red Tiger", "Big Time Gaming"],
+        withdrawal: ["20-40 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "IZZI", 
+        url: "https://izzi-blrs10.com/ccfb1cab8", 
+        image: "/images/logo/9-izzi.jpg",
+        rating: 4.9,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Play'n GO", "Hacksaw"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "IRWIN", 
+        url: "https://irwin-way-one.com/c269091e9", 
+        image: "/images/logo/10-irwin.png",
+        rating: 4.6,
+        bonus: "100% на депозит + 400 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["Microgaming", "Pragmatic Play", "Evolution"],
+        withdrawal: ["10-25 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "FLAGMAN", 
+        url: "https://flagmanway1.com/c0861a6df", 
+        image: "/images/logo/11-flagman.jpg",
+        rating: 4.7,
+        bonus: "200% на депозит + 300 FS",
+        minDeposit: "700₽",
+        depositBonus: "кэшбэк 15%",
+        providers: ["NetEnt", "Playtech", "Evolution", "Pragmatic Play"],
+        withdrawal: ["5-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "JET", 
+        url: "https://jetb-intsemed3.com/caafc9343", 
+        image: "/images/logo/12-jet.jpg",
+        rating: 4.5,
+        bonus: "100% на депозит + 200 фриспинов",
+        minDeposit: "500₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "Hacksaw", "Relax Gaming"],
+        withdrawal: ["15-30 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "LEX", 
+        url: "https://lexyway1.com/c549083c8", 
+        image: "/images/logo/13-lex.png",
+        rating: 4.6,
+        bonus: "150% на депозит + 250 FS",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 4 депозита",
+        providers: ["Yggdrasil", "Quickspin", "Pragmatic Play"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "1GO", 
+        url: "https://1go-blrs10.com/cb31f6f9b", 
+        image: "/images/logo/14-1go.png",
+        rating: 4.8,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Play'n GO"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "FRESH", 
+        url: "https://fresh-blrs10.com/cc07368b1", 
+        image: "/images/logo/15-fresh.jpg",
+        rating: 4.7,
+        bonus: "200% на депозит",
+        minDeposit: "500₽",
+        depositBonus: "300 фриспинов",
+        providers: ["Microgaming", "Evolution", "Red Tiger"],
+        withdrawal: ["10-25 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "VOLNA", 
+        url: "https://vln-blrs01.com/cace351b0", 
+        image: "/images/logo/16-volna.png",
+        rating: 4.5,
+        bonus: "100% на депозит + 400 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["Playtech", "NetEnt", "Pragmatic Play"],
+        withdrawal: ["15-30 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "LEGZO", 
+        url: "https://gzo-blrs21.com/c12ac2045", 
+        image: "/images/logo/17-legzo.jpg",
+        rating: 4.6,
+        bonus: "150% на депозит + 200 FS",
+        minDeposit: "700₽",
+        depositBonus: "кэшбэк 10%",
+        providers: ["Pragmatic Play", "Hacksaw", "Yggdrasil"],
+        withdrawal: ["5-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "HUPY", 
+        url: "https://hhypec.com/de995ae25", 
+        image: "/images/logo/18-hupy.png",
+        rating: 4.4,
+        bonus: "100% на депозит + 300 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["NetEnt", "Microgaming", "Evolution"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "Honey Money", 
+        url: "https://hm228.com/d024aa502", 
+        image: "/images/logo/19-honey-money.webp",
+        rating: 4.7,
+        bonus: "200% на депозит + 500 FS",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "Play'n GO", "Evolution", "Big Time Gaming"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "Cryptoboss", 
+        url: "https://cryptobossc.online/dc0b9bf46", 
+        image: "/images/logo/20-cryptoboss.jpg",
+        rating: 4.9,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Hacksaw"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта", "USDT"]
+    },
+    { 
+        name: "Unlim", 
+        url: "https://unlimc.net/d974355c5", 
+        image: "/images/logo/21-unlim.svg",
+        rating: 4.6,
+        bonus: "150% на депозит",
+        minDeposit: "500₽",
+        depositBonus: "250 фриспинов",
+        providers: ["Microgaming", "Yggdrasil", "Red Tiger"],
+        withdrawal: ["10-25 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "Auf", 
+        url: "https://aufas.com/dc595f833", 
+        image: "/images/logo/22-auf.svg",
+        rating: 4.5,
+        bonus: "100% на депозит + 300 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["NetEnt", "Playtech", "Evolution"],
+        withdrawal: ["15-30 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "KILOGRAM", 
+        url: "https://kgpar1.com/refs/share?refId=ref_Id_VHxfML08jN&partnerId=13970&authorization=signup", 
+        image: "/images/logo/23-kilogram.svg",
+        rating: 4.7,
+        bonus: "200% на депозит + 400 FS",
+        minDeposit: "700₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "Hacksaw", "Relax Gaming", "Play'n GO"],
+        withdrawal: ["5-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "SYKAA", 
+        url: "https://s-way-d.com/?source=channel1&pid=129726", 
+        image: "/images/logo/24-sykaa.png",
+        rating: 4.4,
+        bonus: "100% на депозит + 200 фриспинов",
+        minDeposit: "500₽",
+        depositBonus: "кэшбэк 10%",
+        providers: ["Microgaming", "Evolution", "Yggdrasil"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "VAVADA", 
+        url: "https://gate707.com/?promo=084aa5f1-e980-4310-9af8-4385c92d2d70&target=register", 
+        image: "/images/logo/25-vavada.jpg",
+        rating: 4.9,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Play'n GO", "Hacksaw"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "MOSTBET", 
+        url: "https://kxfmqfgmb.com/jgoF", 
+        image: "/images/logo/26-mostbet.jpg",
+        rating: 4.6,
+        bonus: "150% на депозит + 250 FS",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["Pragmatic Play", "NetEnt", "Microgaming"],
+        withdrawal: ["10-25 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "1WIN", 
+        url: "https://1wsjca.life/?p=msjg", 
+        image: "/images/logo/27-1win.jpg",
+        rating: 4.8,
+        bonus: "500% на первый депозит",
+        minDeposit: "500₽",
+        depositBonus: "500 фриспинов",
+        providers: ["Pragmatic Play", "Evolution", "Hacksaw", "Playtech"],
+        withdrawal: ["5-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "RAMENBET", 
+        url: "https://45658.call2me.xyz/ru/registration?partner=p45658p3324006p7c12", 
+        image: "/images/logo/28-ramenbet.svg",
+        rating: 4.7,
+        bonus: "100% на депозит + 500 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 5 депозитов",
+        providers: ["Pragmatic Play", "NetEnt", "Evolution", "Yggdrasil"],
+        withdrawal: ["5-15 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "JoyCasino", 
+        url: "https://45658.call2me.pro/ru/registration?partner=p45658p3324005pe7b2", 
+        image: "/images/logo/29-joycasino.svg",
+        rating: 4.5,
+        bonus: "200% на депозит + 200 FS",
+        minDeposit: "700₽",
+        depositBonus: "бонусы на первые 3 депозита",
+        providers: ["Microgaming", "NetEnt", "Playtech"],
+        withdrawal: ["10-20 мин", "Карты РФ", "Крипта"]
+    },
+    { 
+        name: "CasinoX", 
+        url: "https://45658.putweb.co/casino-x/ru/greenonglasses-wmn?partner=p45658p3324004p873a", 
+        image: "/images/logo/30-casinox.svg",
+        rating: 4.6,
+        bonus: "100% на депозит + 400 фриспинов",
+        minDeposit: "1000₽",
+        depositBonus: "бонусы на первые 4 депозита",
+        providers: ["Pragmatic Play", "Evolution", "Hacksaw", "Play'n GO"],
+        withdrawal: ["5-20 мин", "Карты РФ", "Крипта"]
+    }
+];
+
+export default MASSIVE;
