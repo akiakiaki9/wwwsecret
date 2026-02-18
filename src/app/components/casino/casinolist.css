@@ -539,3 +539,199 @@
     padding: 2px 3px;
   }
 }
+
+/* Добавьте в конец файла casinolist.css */
+
+/* Промокод блок */
+.promo-block {
+    background: linear-gradient(135deg, #f97316, #e67e22);
+    border-radius: var(--radius-md);
+    padding: 12px;
+    margin: 5px 0;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(249, 115, 22, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.promo-block::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent
+    );
+    transform: rotate(45deg);
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%) rotate(45deg);
+    }
+    100% {
+        transform: translateX(100%) rotate(45deg);
+    }
+}
+
+.promo-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.promo-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.promo-label {
+    font-size: 10px;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.promo-code {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    background: rgba(255, 255, 255, 0.2);
+    padding: 2px 8px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.promo-divider {
+    width: 1px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.3);
+    margin: 0 10px;
+}
+
+.promo-cash {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 12px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+}
+
+.promo-cash-text {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.promo-cash-icon {
+    font-size: 16px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+.promo-copy-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-sm);
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+    backdrop-filter: blur(5px);
+    letter-spacing: 0.5px;
+}
+
+.promo-copy-btn:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: translateY(-2px);
+}
+
+.promo-copy-btn.copied {
+    background: var(--green);
+    border-color: var(--green);
+    animation: pulse 0.3s ease;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Адаптация под мобилки */
+@media (max-width: 480px) {
+    .promo-block {
+        padding: 10px;
+    }
+
+    .promo-content {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .promo-code {
+        font-size: 14px;
+    }
+
+    .promo-cash {
+        padding: 4px 10px;
+    }
+
+    .promo-cash-text {
+        font-size: 11px;
+    }
+
+    .promo-copy-btn {
+        padding: 6px;
+        font-size: 12px;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 375px) {
+    .promo-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .promo-divider {
+        display: none;
+    }
+
+    .promo-cash {
+        width: 100%;
+        justify-content: center;
+    }
+}

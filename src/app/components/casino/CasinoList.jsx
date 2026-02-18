@@ -6,6 +6,7 @@ import './casinolist.css';
 const CasinoList = () => {
     const [filter, setFilter] = useState('all');
     const [sortBy, setSortBy] = useState('rating');
+    const [copiedCode, setCopiedCode] = useState(null);
 
     // Фильтрация и сортировка казино
     const getFilteredCasinos = () => {
@@ -45,6 +46,12 @@ const CasinoList = () => {
         }
 
         return filtered;
+    };
+
+    const handleCopyCode = (code, index) => {
+        navigator.clipboard.writeText(code);
+        setCopiedCode(index);
+        setTimeout(() => setCopiedCode(null), 2000);
     };
 
     const filteredCasinos = getFilteredCasinos();
@@ -126,6 +133,27 @@ const CasinoList = () => {
                                 <span className="bonus-min">от {casino.minDeposit}</span>
                                 <span className="bonus-multiplier">{casino.depositBonus}</span>
                             </div>
+                        </div>
+
+                        {/* ПРОМОКОД */}
+                        <div className="promo-block">
+                            <div className="promo-content">
+                                <div className="promo-text">
+                                    <span className="promo-label">Вводи промокод</span>
+                                    <span className="promo-code">BEZDEPCHIK</span>
+                                </div>
+                                <div className="promo-divider"></div>
+                                <div className="promo-cash">
+                                    <span className="promo-cash-text">Получай свой кэш</span>
+                                    <span className="promo-cash-icon">💰</span>
+                                </div>
+                            </div>
+                            <button 
+                                className={`promo-copy-btn ${copiedCode === index ? 'copied' : ''}`}
+                                onClick={() => handleCopyCode('BEZDEPCHIK', index)}
+                            >
+                                {copiedCode === index ? 'Скопировано!' : 'Копировать'}
+                            </button>
                         </div>
 
                         {/* Провайдеры */}

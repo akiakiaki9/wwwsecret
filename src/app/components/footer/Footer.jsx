@@ -14,7 +14,7 @@ const Footer = () => {
                     {/* Логотип */}
                     <div className="footer-logo-section">
                         <Link href="/" className="footer-logo">
-                            <span className="footer-logo-text">BET<span className="footer-logo-partner">PARTNER</span></span>
+                            <span className="footer-logo-text">ТОП<span className="footer-logo-partner">КАЗИНО 2026</span></span>
                         </Link>
                         <p className="footer-description">
                             Независимый рейтинг лучших онлайн казино 2026

@@ -58,7 +58,7 @@ const Navbar = () => {
       <div className="nav-container">
         {/* Логотип */}
         <Link href="/" className="logo">
-          <span className="logo-text">BET<span className="logo-partner">PARTNER</span></span>
+          <span className="logo-text">ТОП<span className="logo-partner">КАЗИНО 2026</span></span>
         </Link>
 
         {/* Десктопное меню */}
