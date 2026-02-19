@@ -1,0 +1,11 @@
+# public/robots.txt
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+
+# Для casinopromo.shop
+Sitemap: https://casinopromo.shop/sitemap-casinopromo.xml
+
+# Для mellstroyy.store  
+Sitemap: https://mellstroyy.store/sitemap-mellstroyy.xml
